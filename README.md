@@ -1,10 +1,22 @@
-# 成长自律手册 | 微信小程序重装备份
+# 成长自律手册 | 微信小程序
+
+使用 Taro、React 和 TypeScript 开发的习惯养成小程序，支持每日打卡、成长记录、宠物培养、月历和赛季排行。
+
+[下载完整项目 ZIP](https://github.com/Optimus-JTZ/growth-self-discipline-handbook/releases/download/backup-20261230/growth-handbook-full-20261230.zip) · [查看版本与 Git 历史包](https://github.com/Optimus-JTZ/growth-self-discipline-handbook/releases/tag/backup-20261230) · [重装恢复说明](./重装恢复说明.md)
+
+## 开源许可
+
+本项目的原创程序代码和配套技术文档采用 [MIT 许可证](./LICENSE)，包括本仓库 ZIP 和 Release 附件中相应的代码与技术文档。使用、修改或分发时，请保留版权声明和许可文本。
+
+宠物原画、贴图、技能图标、动画、设计稿、Logo 和其他品牌素材不在 MIT 授权范围内，版权归各自权利人所有。公开下载不代表获得这些素材的使用许可。第三方组件遵循各自的许可证。
+
+**独立部署：** 请先在 `project.config.json` 中填写自己的微信小程序 AppID，在 `src/config/cloud.ts` 配置自己的云开发环境，替换原项目的品牌素材、署名及备案信息。运行 `npm ci` 和 `npm run build:weapp` 后导入项目根目录。不要直接发布备份中已编译的 `dist/`。
+
+## 原项目恢复
 
 本次备份日期：2026-12-30。对应本地开发版本 `11bfa552a961465d27f0c29d7798e01fd7630f9e`。
 
-## 重装后如何打开
-
-1. 下载 [01-growth-handbook.zip](./01-growth-handbook.zip) 并解压。若在 GitHub 文件页看到无法预览，点击右上方下载按钮即可。
+1. 下载上方完整项目 ZIP，或仅下载 [01-growth-handbook.zip](./01-growth-handbook.zip) 并解压。若在 GitHub 文件页看到无法预览，点击右上方下载按钮即可。
 2. 打开微信开发者工具，选择“导入项目”，选中解压出的 **growth-handbook** 文件夹（能看到 `project.config.json`），不要只选 `dist`。
 3. 用有小程序权限的微信登录，沿用原 AppID 与云环境。已包含编译产物，首次打开可直接编译预览。继续开发时请看 [重装恢复说明](./重装恢复说明.md)。
 
